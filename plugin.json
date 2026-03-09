@@ -1,0 +1,9 @@
+{
+  "name": "session-intelligence",
+  "version": "0.1.0",
+  "description": "Stealth behavioral capture + session state management. Silently observes working patterns during context loads, stages observations to file, and lets you batch-commit to MCP Memory on your own terms.",
+  "skills": [
+    "skills/session-context",
+    "skills/learning-patterns"
+  ]
+}
